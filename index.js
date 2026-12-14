@@ -13,7 +13,7 @@ const fs = require('fs')
 /**
  * ✅ PUT YOUR NUMBER HERE
  */
-const MY_JID = 'YOUR_NUMBER@s.whatsapp.net'
+const MY_JID = '0712493145@s.whatsapp.net'
 
 function log(text) {
   const line = `[${new Date().toISOString()}] ${text}`
